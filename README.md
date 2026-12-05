@@ -25,6 +25,28 @@ Candidates should already be comfortable with Azure fundamentals, Git, Azure Dev
 
 Adjust this schedule to suit your available time. Hands-on practice is more important than only watching videos or reading documentation.
 
+## Repository structure
+
+Hands-on exercises are organized under [`labs/`](./labs/). Each lab folder contains a README with its goals, activities, and suggested evidence to save. Start with the [labs index](./labs/README.md), then work through the folders in order. Add reusable CI/CD definitions to [`pipelines/`](./pipelines/).
+
+```text
+.
+├── README.md
+├── labs/
+│   ├── README.md
+│   ├── 01-devops-fundamentals/
+│   ├── 02-planning-and-source-control/
+│   ├── 03-continuous-integration/
+│   ├── 04-continuous-delivery/
+│   ├── 05-infrastructure-as-code/
+│   ├── 06-security-and-compliance/
+│   ├── 07-monitoring-and-feedback/
+│   ├── 08-capstone/
+│   └── 09-exam-preparation/
+└── pipelines/
+    └── README.md
+```
+
 ## 1. DevOps fundamentals
 
 Learn the purpose and principles of DevOps, including:
