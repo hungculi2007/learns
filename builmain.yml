@@ -1,0 +1,14 @@
+trigger: none
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- checkout: self
+
+- task: PublishBuildArtifacts@1
+  displayName: Publish ARM Template
+  inputs:
+    PathtoPublish: 'labs/05-infrastructure-as-code/resource-group'
+    ArtifactName: 'arm-template'
+    publishLocation: 'Container'
