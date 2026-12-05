@@ -5,7 +5,7 @@
     "resourceGroupName": {
       "type": "string",
       "metadata": {
-        "description": "Names of the resource group to create."
+        "description": "Namesss of the resource group to create."
       }
     },
     "location": {
