@@ -16,8 +16,8 @@ jobs:
         with:
           client-id: ${{ vars.APP_CLIENT_ID }}
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
-          owner: modernjobs
-          repositories: demo-app
+          owner: hungculi2007
+          repositories: learns
           permission-issues: write
 
       # Step 2: Call GitHub API
