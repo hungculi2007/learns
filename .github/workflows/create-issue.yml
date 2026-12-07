@@ -27,6 +27,6 @@ jobs:
         run: |
           gh api \
             --method POST \
-            /repos/modernjobs/demo-app/issues \
+            /repos/hungculi2007/learns/issues \
             -f title="Issue created by App1" \
             -f body="This issue was created automatically by GitHub Actions using GitHub App App1."
