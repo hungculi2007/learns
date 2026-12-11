@@ -1,5 +1,5 @@
 # AZ-400 Learning Path
-
+[![Create Issue using GitHub App](https://github.com/hungculi2007/learns/actions/workflows/create-issue.yml/badge.svg)](https://github.com/hungculi2007/learns/actions/workflows/create-issue.yml)
 This repository provides a practical learning path for the **Microsoft Certified: DevOps Engineer Expert** certification, earned by passing the [AZ-400 exam](https://learn.microsoft.com/credentials/certifications/exams/az-400/).
 
 ## Prerequisites
